@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="description" content="Typing Speed Test — measure your WPM, accuracy and time in Timed or Passage mode." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Typing Speed Test</title>
+
+</head>
+<body>
+    <!--  canvas  -->
+    <canvas id="canvas" aria-hidden="true"></canvas>
+
+    <!--  toast  -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!--  header  -->
+
+   <header>
+    <div class="container header-inner">
+
+      <!-- Logo desktop -->
+      <a href="/" class="logo" aria-label="Typing Speed Test home">
+        <img
+          src="./assets/images/logo-large.svg"
+          alt="Typing Speed Test"
+          class="logo-img logo-large"
+          width="214"
+          height="38"
+          loading="eager"
+        />
+        <img
+          src="./assets/images/logo-small.svg"
+          alt="Typing Speed Test"
+          class="logo-img logo-small"
+          width="32"
+          height="32"
+          loading="eager"
+        />
+      </a>
+
+      <!-- Personal best -->
+      <div class="personal-best" aria-live="polite" aria-label="Personal best score">
+        <img
+          src="./assets/images/icon-personal-best.svg"
+          alt=""
+          aria-hidden="true"
+          class="pb-icon"
+          width="20"
+          height="20"
+          loading="eager"
+        />
+        <span class="pb-label">Personal best:</span>
+        <span class="pb-value" id="personal-best-value">—</span>
+      </div>
+
+    </div>
+  </header>
+
+    <!--  stats and control bar  -->
+      <div class="stats-bar">
+        <div class="container stats-inner">
+          <!--  stats  -->
+            <div class="stats-group">
+              <div class="stat">
+                <span class="stat-label">WPM:</span>
+                <span class="stat-value" id="stat-accuracy">0</span>
+              </div>
+              <div class="divi" aria-hidden="true"></div>
+              <div class="stat">
+                <span class="stat-label">Accuracy</span>
+                <span class="stat-value" id="stat-accuracy">100%</span>
+              </div>
+              <div class="divi" aria-hidden="true"></div>
+              <div class="stat">
+                <span class="stat-label">Time</span>
+                <span class="stat-value" id="stat-accuracy">1:00</span>
+              </div>
+            </div>
+
+            <!--  controls ordenador -->
+            <div class="controls">
+              <div class="control-group" role="group" aria-label="Difficulty">
+                <span class="control-label">Difficulty</span>
+                <button class="pill active" data-difficulty="easy" aria-pressed="true">Easy</button>
+                <button class="pill" data-difficulty="medium" aria-pressed="false">Medium</button>
+                <button class="pill" data-difficulty="hard" aria-pressed="false">Hard</button>
+              </div>
+              <div class="control-group" role="group" aria-label="Select mode">
+                <span class="control-label">Mode:</span>
+                <button class="pill active" data-mode="timed" aria-pressed="true">Timed (60)</button>
+                <button class="pill" data-mode="passage" aria-pressed="">passage</button>
+              </div>
+            </div>
+
+            <!--  controls celular -->
+              <div class="controls control-mobile">
+                <div class="select-wrapper ">
+                  <select id="select-difficulty" aria-label="Select Difficulty">
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                  </select>
+                <img src="./assets/images/icon-down-arrow.svg" alt="" aria-hidden="true" class="select-arrow" width="12" height="12" />
+                </div>
+                <div class="select-wrapper">
+                  <select id="select-mode" aria-label="Select mode">
+                    <option value="timed">Timed (60)</option>
+                    <option value="passage">Passage</option>
+                  </select>
+                <img src="./assets/images/icon-down-arrow.svg" alt="" aria-hidden="true" class="select-arrow" width="12" height="12" />
+                </div>
+              </div>
+        </div>
+      </div>
+
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
